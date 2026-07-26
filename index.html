@@ -492,10 +492,23 @@ const els = {
   myIdeas: document.getElementById('myIdeas'),
 };
 
+// Storage: use standard localStorage when available (real websites like GitHub Pages),
+// fall back to the Claude artifact sandbox's window.storage only if localStorage is absent.
+const hasLocal = (() => {
+  try { const k='__t'; window.localStorage.setItem(k,'1'); window.localStorage.removeItem(k); return true; }
+  catch (e) { return false; }
+})();
+
 async function load() {
   try {
-    const r = await window.storage.get('quest-state');
-    if (r && r.value) state = JSON.parse(r.value);
+    let raw = null;
+    if (hasLocal) {
+      raw = window.localStorage.getItem('quest-state');
+    } else if (window.storage) {
+      const r = await window.storage.get('quest-state');
+      raw = r && r.value ? r.value : null;
+    }
+    if (raw) state = JSON.parse(raw);
   } catch (e) { /* first run, no data */ }
   if (!state.tasks || state.tasks.length === 0) {
     state.tasks = [
@@ -521,8 +534,11 @@ async function load() {
 }
 
 async function save() {
-  try { await window.storage.set('quest-state', JSON.stringify(state)); }
-  catch (e) { console.error('save failed', e); }
+  try {
+    const data = JSON.stringify(state);
+    if (hasLocal) window.localStorage.setItem('quest-state', data);
+    else if (window.storage) await window.storage.set('quest-state', data);
+  } catch (e) { console.error('save failed', e); }
 }
 
 function toast(msg, sub) {

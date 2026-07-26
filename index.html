@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homework Quest</title>
+<style>
+  @font-face {
+    font-family: 'VT323';
+    font-style: normal; font-weight: 400; font-display: swap;
+    src: url(data:font/woff2;base64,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) format('woff2');
+  }
+  @font-face {
+    font-family: 'Jersey 15';
+    font-style: normal; font-weight: 400; font-display: swap;
+    src: url(data:font/woff2;base64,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) format('woff2');
+  }
+
+  :root {
+    --dirt: #6b4a2f;
+    --grass: #5a9e3a;
+    --grass-dark: #417026;
+    --stone: #7d7d7d;
+    --deep: #1b2838;
+    --deep2: #24384f;
+    --gold: #f2c744;
+    --xp: #55d6be;
+    --diamond: #4fd0e0;
+    --panel: #2c2620;
+    --panel-line: #12100c;
+    --text: #e8e2d4;
+    --red: #d0473c;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'VT323', monospace;
+    background:
+      linear-gradient(180deg, #3a6ea5 0%, #6a9bd0 55%, #8fbf6a 55%, #6f9e4a 100%);
+    min-height: 100vh;
+    color: var(--text);
+    font-size: 20px;
+    padding: 20px 12px 60px;
+    display: flex;
+    justify-content: center;
+    image-rendering: pixelated;
+  }
+
+  .app { width: 100%; max-width: 560px; }
+
+  h1 {
+    font-family: 'Jersey 15', sans-serif;
+    font-size: 52px;
+    text-align: center;
+    color: #fff;
+    letter-spacing: 1px;
+    text-shadow: 3px 3px 0 var(--grass-dark), 6px 6px 0 rgba(0,0,0,.35);
+    margin-bottom: 4px;
+    line-height: 1;
+  }
+  .subtitle {
+    text-align: center;
+    color: #eafbe0;
+    font-size: 22px;
+    margin-bottom: 18px;
+    text-shadow: 2px 2px 0 rgba(0,0,0,.3);
+  }
+
+  .panel {
+    background: var(--panel);
+    border: 4px solid var(--panel-line);
+    box-shadow: inset 0 0 0 2px #4a4038, 6px 6px 0 rgba(0,0,0,.3);
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+
+  /* Player stats */
+  .stats { display: flex; align-items: center; gap: 14px; }
+  .avatar {
+    width: 56px; height: 56px; flex-shrink: 0;
+    background:
+      linear-gradient(180deg, #7a5a3c 0 45%, #5a9e3a 45% 100%);
+    border: 3px solid var(--panel-line);
+    position: relative;
+  }
+  .avatar::before, .avatar::after {
+    content:''; position:absolute; width:9px; height:9px; background:#1b2838; top:16px;
+  }
+  .avatar::before { left: 11px; } .avatar::after { right: 11px; }
+
+  .level-block { flex: 1; }
+  .level-line { display: flex; justify-content: space-between; align-items: baseline; }
+  .level-line .lv { font-family:'Jersey 15'; font-size: 30px; color: var(--gold); }
+  .level-line .xp { font-size: 18px; color: var(--xp); }
+
+  .xp-track {
+    height: 20px; background: #14110c; border: 2px solid var(--panel-line);
+    margin-top: 6px; position: relative; overflow: hidden;
+  }
+  .xp-fill {
+    height: 100%; width: 0%;
+    background: repeating-linear-gradient(90deg, var(--xp) 0 8px, #3fb9a2 8px 12px);
+    transition: width .5s cubic-bezier(.2,.8,.2,1);
+  }
+
+  .badges { display: flex; gap: 10px; margin-top: 14px; }
+  .badge {
+    flex: 1; text-align: center; background: var(--deep2);
+    border: 2px solid var(--panel-line); padding: 6px 4px;
+  }
+  .badge .num { font-family:'Jersey 15'; font-size: 26px; color:#fff; display:block; line-height:1; }
+  .badge .lbl { font-size: 15px; color: #b9c7d6; text-transform: uppercase; letter-spacing:1px; }
+  .badge.streak .num { color: var(--gold); }
+  .badge.gems .num { color: var(--diamond); }
+
+  /* Section header */
+  .sec-head {
+    font-family:'Jersey 15'; font-size: 26px; color:#fff;
+    margin: 4px 4px 12px; text-shadow: 2px 2px 0 rgba(0,0,0,.3);
+    display:flex; align-items:center; gap:10px;
+  }
+  .sec-head .cube { width:18px; height:18px; background:var(--grass); border:2px solid var(--panel-line); }
+
+  /* Tasks */
+  .task {
+    display:flex; align-items:center; gap:12px;
+    background: var(--deep); border:3px solid var(--panel-line);
+    padding: 12px; margin-bottom: 10px; cursor: pointer;
+    transition: transform .08s, background .2s;
+    user-select: none;
+  }
+  .task:hover { transform: translateX(3px); background: var(--deep2); }
+  .task .block {
+    width: 34px; height: 34px; flex-shrink:0;
+    background:
+      repeating-linear-gradient(45deg,#8a6a44 0 6px,#7a5a38 6px 12px);
+    border: 2px solid var(--panel-line);
+    display:flex; align-items:center; justify-content:center;
+    font-size: 22px; color: var(--stone);
+  }
+  .task .name { flex:1; font-size: 22px; }
+  .task .rew { font-size: 18px; color: var(--xp); white-space:nowrap; }
+
+  .task.done { opacity: .55; }
+  .task.done .name { text-decoration: line-through; color: #9a9284; }
+  .task.done .block {
+    background: repeating-linear-gradient(45deg,#4fd0e0 0 6px,#3ba6b4 6px 12px);
+    color:#fff;
+  }
+  .task.mining { animation: shake .25s; }
+  @keyframes shake { 25%{transform:translateX(-4px)} 75%{transform:translateX(4px)} }
+
+  .task .handle {
+    flex-shrink:0; font-size:22px; color:#8a8272; cursor:grab;
+    padding:0 2px; line-height:1; touch-action:none; user-select:none;
+  }
+  .task .handle:active { cursor:grabbing; }
+  .task.dragging { opacity:.5; }
+  .task.drop-target { outline:3px dashed var(--grass); outline-offset:-3px; }
+
+  .task .name-edit {
+    flex:1; font-family:'VT323'; font-size:22px; padding:4px 8px;
+    background:#14110c; border:2px solid var(--grass); color:var(--text);
+  }
+  .task .name-edit:focus { outline:2px solid var(--grass); }
+  body.parent .task .name { cursor:text; }
+
+  .task-input { display:flex; gap:8px; margin-top:6px; }
+  .task-input input {
+    flex:1; font-family:'VT323'; font-size:20px; padding:10px;
+    background:#14110c; border:3px solid var(--panel-line); color:var(--text);
+  }
+  .task-input input:focus { outline:2px solid var(--grass); }
+
+  button {
+    font-family:'Jersey 15'; font-size:20px; cursor:pointer;
+    background: var(--grass); color:#fff; border:3px solid var(--panel-line);
+    padding: 8px 16px; text-shadow:1px 1px 0 rgba(0,0,0,.3);
+    box-shadow: inset 0 -4px 0 rgba(0,0,0,.25);
+    transition: transform .06s;
+  }
+  button:hover { background: var(--grass-dark); }
+  button:active { transform: translateY(2px); box-shadow: inset 0 -2px 0 rgba(0,0,0,.25); }
+  button.ghost { background: var(--stone); }
+  button.small { padding: 6px 10px; font-size:16px; }
+
+  .row-actions { display:flex; justify-content:space-between; margin-top:14px; align-items:center; }
+  .hint { font-size:16px; color:#9a9284; }
+
+  /* Level up toast */
+  .toast {
+    position: fixed; left:50%; top:20%; transform: translate(-50%,-20px);
+    background: var(--gold); color:#3a2a00; font-family:'Jersey 15'; font-size:34px;
+    padding:16px 30px; border:4px solid #a07d00;
+    box-shadow: 0 8px 0 rgba(0,0,0,.3); opacity:0; pointer-events:none;
+    transition: opacity .3s, transform .3s; z-index:50; text-align:center;
+  }
+  .toast.show { opacity:1; transform: translate(-50%,0); }
+  .toast small { display:block; font-family:'VT323'; font-size:20px; color:#5a4400; }
+
+  .empty { text-align:center; color:#9a9284; padding:14px; font-size:19px; }
+
+  /* Shop */
+  .reward {
+    display:flex; align-items:center; gap:12px;
+    background: var(--deep); border:3px solid var(--panel-line);
+    padding: 12px; margin-bottom: 10px;
+  }
+  .reward .icon {
+    width:34px; height:34px; flex-shrink:0;
+    background: repeating-linear-gradient(45deg,#4fd0e0 0 6px,#3ba6b4 6px 12px);
+    border:2px solid var(--panel-line);
+    display:flex; align-items:center; justify-content:center; font-size:20px;
+  }
+  .reward .name { flex:1; font-size:22px; }
+  .reward .cost { font-size:19px; color:var(--diamond); white-space:nowrap; margin-right:4px; }
+  .reward .del { background:var(--red); padding:4px 8px; font-size:14px; }
+  .reward button:disabled { opacity:.4; cursor:not-allowed; }
+
+  .shop-input { display:flex; gap:8px; margin-top:6px; }
+  .shop-input input.rname { flex:1; }
+  .shop-input input.rcost { width:70px; text-align:center; }
+  .shop-input input {
+    font-family:'VT323'; font-size:20px; padding:10px;
+    background:#14110c; border:3px solid var(--panel-line); color:var(--text);
+  }
+  .shop-input input:focus { outline:2px solid var(--diamond); }
+
+  .owed {
+    background:#3a2f14; border:3px solid var(--panel-line);
+    padding:10px 12px; margin-bottom:10px; display:flex;
+    align-items:center; gap:10px; justify-content:space-between;
+  }
+  .owed .txt { font-size:19px; color:var(--gold); flex:1; }
+  .owed .paid { background:var(--grass); padding:5px 10px; font-size:15px; }
+  .owed-head {
+    font-size:17px; color:#c9b876; text-transform:uppercase; letter-spacing:1px;
+    margin: 2px 2px 8px; border-bottom:2px solid #4a4038; padding-bottom:4px;
+  }
+  .owed-empty { font-size:17px; color:#8a8272; padding:2px 2px 10px; }
+
+  .templates { margin-top:14px; border-top:2px solid #4a4038; padding-top:12px; }
+  .tmpl-head {
+    font-size:17px; color:#9fc07a; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px;
+  }
+  .tmpl {
+    display:flex; align-items:center; gap:8px; background:var(--deep);
+    border:2px solid var(--panel-line); padding:8px 10px; margin-bottom:8px;
+  }
+  .tmpl .tname { flex:1; font-size:20px; }
+  .tmpl .load { background:var(--grass); padding:5px 12px; font-size:15px; }
+  .tmpl .del { background:var(--red); padding:4px 8px; font-size:14px; }
+  .tmpl-empty { font-size:16px; color:#8a8272; padding:2px 0 8px; }
+
+  .wishlist { margin-top:14px; border-top:2px solid #4a4038; padding-top:12px; }
+  .wish-head {
+    font-size:17px; color:#e0c25a; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px;
+  }
+  .wish {
+    display:flex; align-items:center; gap:8px; background:#2f2a1c;
+    border:2px solid var(--panel-line); padding:8px 10px; margin-bottom:8px; flex-wrap:wrap;
+  }
+  .wish .wtext { flex:1 1 100%; font-size:20px; color:#f0e6c8; }
+  .wish .wcost {
+    width:64px; font-family:'VT323'; font-size:19px; text-align:center; padding:6px;
+    background:#14110c; border:2px solid var(--panel-line); color:var(--text);
+  }
+  .wish .approve { background:var(--grass); padding:6px 12px; font-size:15px; }
+  .wish .deny { background:var(--red); padding:6px 10px; font-size:14px; }
+  .wish .wreason {
+    flex:1 1 60%; font-family:'VT323'; font-size:18px; padding:6px 8px;
+    background:#14110c; border:2px solid var(--panel-line); color:var(--text);
+  }
+  .wish .wreason:focus { outline:2px solid var(--red); }
+  .wish-empty { font-size:16px; color:#8a8272; padding:2px 0 8px; }
+
+  .my-ideas { margin-top:12px; }
+  .ideas-head { font-size:16px; color:#9aa7b5; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px; }
+  .idea {
+    background:var(--deep); border:2px solid var(--panel-line);
+    padding:9px 11px; margin-bottom:8px;
+  }
+  .idea-top { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .idea-name { font-size:19px; }
+  .idea-badge { font-size:14px; padding:3px 8px; border:2px solid var(--panel-line); white-space:nowrap; }
+  .b-pending { background:#3a3520; color:#e0c25a; }
+  .b-approved { background:#1f4029; color:#7fe0a0; }
+  .b-declined { background:#40261f; color:#e0a08a; }
+  .idea-info { font-size:16px; color:#b9c7d6; margin-top:5px; }
+  .idea-edit, .idea-clear {
+    margin-top:8px; margin-right:6px; font-size:14px; padding:5px 10px;
+    background:var(--stone);
+  }
+  .idea-edit { background:var(--diamond); color:#08333a; }
+  .idea-editfield {
+    display:block; width:100%; margin-top:8px; font-family:'VT323'; font-size:19px;
+    padding:6px 8px; background:#14110c; border:2px solid var(--diamond); color:var(--text);
+  }
+  .idea-editfield:focus { outline:2px solid var(--diamond); }
+
+  .suggest-box { margin-top:14px; border-top:2px solid #4a4038; padding-top:12px; }
+  .suggest-head { font-size:19px; color:#c9d3df; margin-bottom:8px; }
+  .suggest-input { display:flex; gap:8px; margin-top:6px; }
+  .suggest-input input {
+    flex:1; font-family:'VT323'; font-size:20px; padding:10px;
+    background:#14110c; border:3px solid var(--panel-line); color:var(--text);
+  }
+  .suggest-input input:focus { outline:2px solid var(--diamond); }
+
+  /* Parent mode */
+  .parent-bar { display:flex; justify-content:center; margin-bottom:16px; }
+  .parent-toggle {
+    background: var(--stone); font-size:16px; padding:6px 14px;
+    display:flex; align-items:center; gap:6px;
+  }
+  .parent-toggle.on { background: var(--grass); }
+
+  /* hide parent-only controls unless unlocked */
+  body:not(.parent) .parent-only { display:none !important; }
+  body:not(.parent) .shop-input,
+  body:not(.parent) .task-input { display:none !important; }
+
+  .modal-bg {
+    position:fixed; inset:0; background:rgba(0,0,0,.7);
+    display:none; align-items:center; justify-content:center; z-index:60; padding:20px;
+  }
+  .modal-bg.show { display:flex; }
+  .modal {
+    background: var(--panel); border:4px solid var(--panel-line);
+    box-shadow: 6px 6px 0 rgba(0,0,0,.4); padding:22px; width:100%; max-width:320px; text-align:center;
+  }
+  .modal h2 { font-family:'Jersey 15'; font-size:30px; color:#fff; margin-bottom:6px; }
+  .modal p { font-size:18px; color:#b9c7d6; margin-bottom:14px; }
+  .modal input {
+    font-family:'Jersey 15'; font-size:34px; letter-spacing:10px; text-align:center;
+    width:100%; padding:10px; background:#14110c; border:3px solid var(--panel-line);
+    color:#fff; margin-bottom:14px;
+  }
+  .modal input:focus { outline:2px solid var(--grass); }
+  .modal .modal-actions { display:flex; gap:8px; }
+  .modal .modal-actions button { flex:1; }
+  .modal .err { color:var(--red); font-size:17px; min-height:20px; margin-bottom:8px; }
+</style>
+</head>
+<body>
+<div class="app">
+  <h1>Homework Quest</h1>
+  <div class="subtitle">Mine your tasks. Earn XP. Level up.</div>
+
+  <div class="parent-bar">
+    <button class="parent-toggle" id="parentToggle">🔒 Parent Mode</button>
+  </div>
+
+  <div class="panel">
+    <div class="stats">
+      <div class="avatar"></div>
+      <div class="level-block">
+        <div class="level-line">
+          <span class="lv" id="levelLabel">Level 1</span>
+          <span class="xp" id="xpLabel">0 / 100 XP</span>
+        </div>
+        <div class="xp-track"><div class="xp-fill" id="xpFill"></div></div>
+      </div>
+    </div>
+    <div class="badges">
+      <div class="badge streak"><span class="num" id="streakNum">0</span><span class="lbl">Day Streak</span></div>
+      <div class="badge gems"><span class="num" id="gemNum">0</span><span class="lbl">Gems</span></div>
+      <div class="badge"><span class="num" id="doneNum">0</span><span class="lbl">Mined Today</span></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="sec-head"><span class="cube"></span>Today's Blocks</div>
+    <div id="taskList"></div>
+    <div class="task-input">
+      <input id="taskField" type="text" placeholder="Add a task… e.g. Math worksheet" maxlength="60">
+      <button id="addBtn">Add</button>
+    </div>
+    <div class="row-actions">
+      <span class="hint">Tap a block to mine it ⛏️</span>
+      <button class="ghost small parent-only" id="resetBtn">↻ Start New Day</button>
+    </div>
+    <div class="templates parent-only" id="templateArea">
+      <div class="tmpl-head">Day Templates</div>
+      <div id="templateList"></div>
+      <div class="shop-input">
+        <input id="templateName" class="rname" type="text" placeholder="Save current list as… e.g. School Day" maxlength="30">
+        <button id="saveTemplate">Save</button>
+      </div>
+      <span class="hint">Load a template to start a day with that set of tasks.</span>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="sec-head"><span class="cube" style="background:var(--diamond)"></span>Reward Shop</div>
+    <div class="owed-head">🎁 Owed — to deliver</div>
+    <div id="owedList"></div>
+    <div id="rewardList"></div>
+    <div class="shop-input">
+      <input id="rewardName" class="rname" type="text" placeholder="Reward… e.g. 30 min Minecraft" maxlength="50">
+      <input id="rewardCost" class="rcost" type="number" placeholder="💎" min="1" max="999">
+      <button id="addReward">Add</button>
+    </div>
+    <div class="row-actions">
+      <span class="hint">Set rewards & prices together. Redeem with 💎 gems.</span>
+    </div>
+
+    <div class="wishlist parent-only" id="wishArea">
+      <div class="wish-head">⭐ Wish List — to review</div>
+      <div id="wishList"></div>
+    </div>
+
+    <div class="suggest-box">
+      <div class="suggest-head">💡 Got a reward idea?</div>
+      <div class="suggest-input">
+        <input id="suggestName" class="rname" type="text" placeholder="Suggest a reward for Mum/Dad…" maxlength="50">
+        <button id="suggestBtn">Send</button>
+      </div>
+      <span class="hint">Your idea gets sent to your parent to consider.</span>
+      <div class="my-ideas" id="myIdeas"></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-bg" id="pinModal">
+  <div class="modal">
+    <h2 id="pinTitle">Parent PIN</h2>
+    <p id="pinPrompt">Enter your 4-digit PIN</p>
+    <input id="pinInput" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]*" placeholder="••••">
+    <div class="err" id="pinErr"></div>
+    <div class="modal-actions">
+      <button class="ghost" id="pinCancel">Cancel</button>
+      <button id="pinOk">OK</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const XP_PER_TASK = 40;
+const GEM_PER_TASK = 2;
+const xpForLevel = lv => 100 + (lv - 1) * 60; // grows each level
+
+let state = {
+  xp: 0, level: 1, gems: 0, streak: 0,
+  lastDay: null,
+  tasks: [],
+  rewards: [],
+  owed: [],
+  pin: null,
+  templates: [],
+  unlocked: false,
+  suggestions: []
+};
+
+let parentMode = false;
+let dragId = null;
+
+const els = {
+  list: document.getElementById('taskList'),
+  field: document.getElementById('taskField'),
+  add: document.getElementById('addBtn'),
+  reset: document.getElementById('resetBtn'),
+  levelLabel: document.getElementById('levelLabel'),
+  xpLabel: document.getElementById('xpLabel'),
+  xpFill: document.getElementById('xpFill'),
+  streakNum: document.getElementById('streakNum'),
+  gemNum: document.getElementById('gemNum'),
+  doneNum: document.getElementById('doneNum'),
+  toast: document.getElementById('toast'),
+  rewardList: document.getElementById('rewardList'),
+  owedList: document.getElementById('owedList'),
+  rewardName: document.getElementById('rewardName'),
+  rewardCost: document.getElementById('rewardCost'),
+  addReward: document.getElementById('addReward'),
+  parentToggle: document.getElementById('parentToggle'),
+  pinModal: document.getElementById('pinModal'),
+  pinTitle: document.getElementById('pinTitle'),
+  pinPrompt: document.getElementById('pinPrompt'),
+  pinInput: document.getElementById('pinInput'),
+  pinErr: document.getElementById('pinErr'),
+  pinOk: document.getElementById('pinOk'),
+  pinCancel: document.getElementById('pinCancel'),
+  templateList: document.getElementById('templateList'),
+  templateName: document.getElementById('templateName'),
+  saveTemplate: document.getElementById('saveTemplate'),
+  suggestName: document.getElementById('suggestName'),
+  suggestBtn: document.getElementById('suggestBtn'),
+  wishList: document.getElementById('wishList'),
+  myIdeas: document.getElementById('myIdeas'),
+};
+
+async function load() {
+  try {
+    const r = await window.storage.get('quest-state');
+    if (r && r.value) state = JSON.parse(r.value);
+  } catch (e) { /* first run, no data */ }
+  if (!state.tasks || state.tasks.length === 0) {
+    state.tasks = [
+      { id: 1, name: 'Reading — 20 minutes', done: false },
+      { id: 2, name: 'Math worksheet', done: false },
+      { id: 3, name: 'Pack school bag', done: false },
+    ];
+  }
+  if (!state.rewards) state.rewards = [];
+  if (!state.owed) state.owed = [];
+  if (!state.templates) state.templates = [];
+  if (!state.suggestions) state.suggestions = [];
+  state.suggestions.forEach(s => { if (!s.status) { s.status = 'pending'; s.reason = s.reason || ''; } });
+  if (state.rewards.length === 0) {
+    state.rewards = [
+      { id: 1, name: '30 min Minecraft', cost: 10 },
+      { id: 2, name: 'Pick weekend dinner', cost: 20 },
+      { id: 3, name: 'New Minecraft skin', cost: 50 },
+    ];
+  }
+  if (state.unlocked) setParentMode(true);
+  else render();
+}
+
+async function save() {
+  try { await window.storage.set('quest-state', JSON.stringify(state)); }
+  catch (e) { console.error('save failed', e); }
+}
+
+function toast(msg, sub) {
+  els.toast.innerHTML = msg + (sub ? '<small>'+sub+'</small>' : '');
+  els.toast.classList.add('show');
+  setTimeout(() => els.toast.classList.remove('show'), 1900);
+}
+
+function grantXP(amount) {
+  state.xp += amount;
+  let leveled = false;
+  while (state.xp >= xpForLevel(state.level)) {
+    state.xp -= xpForLevel(state.level);
+    state.level++;
+    leveled = true;
+  }
+  if (leveled) toast('LEVEL UP!', 'You reached Level ' + state.level);
+}
+
+function toggleTask(id, el) {
+  const t = state.tasks.find(x => x.id === id);
+  if (!t) return;
+  t.done = !t.done;
+  if (t.done) {
+    el.classList.add('mining');
+    setTimeout(() => el.classList.remove('mining'), 250);
+    state.gems += GEM_PER_TASK;
+    grantXP(XP_PER_TASK);
+    if (state.tasks.every(x => x.done)) {
+      bumpStreak();
+      setTimeout(() => toast('ALL BLOCKS MINED!', '+1 day streak 🔥'), 400);
+    }
+  } else {
+    state.gems = Math.max(0, state.gems - GEM_PER_TASK);
+    state.xp = Math.max(0, state.xp - XP_PER_TASK);
+  }
+  save(); render();
+}
+
+function bumpStreak() {
+  const today = new Date().toDateString();
+  if (state.lastDay !== today) { state.streak++; state.lastDay = today; }
+}
+
+function addTask() {
+  const v = els.field.value.trim();
+  if (!v) return;
+  state.tasks.push({ id: Date.now(), name: v, done: false });
+  els.field.value = '';
+  save(); render();
+}
+
+function deleteTask(id) {
+  state.tasks = state.tasks.filter(t => t.id !== id);
+  save(); render();
+}
+
+function renameTask(id, newName) {
+  const t = state.tasks.find(x => x.id === id);
+  if (!t) return;
+  const v = newName.trim();
+  if (v) t.name = v;
+  save(); render();
+}
+
+function reorderTask(fromId, toId) {
+  if (fromId === toId) return;
+  const arr = state.tasks;
+  const from = arr.findIndex(t => t.id === fromId);
+  const to = arr.findIndex(t => t.id === toId);
+  if (from < 0 || to < 0) return;
+  const [moved] = arr.splice(from, 1);
+  arr.splice(to, 0, moved);
+  save(); render();
+}
+
+function newDay() {
+  // Keeps the whole task list, just un-mines everything for a fresh day.
+  // Level, XP and gems are permanent and intentionally NOT reset.
+  state.tasks.forEach(t => t.done = false);
+  save(); render();
+  toast('NEW DAY!', 'Tasks reset — level & gems kept');
+}
+
+function saveTemplate() {
+  const name = els.templateName.value.trim();
+  if (!name) return;
+  if (state.tasks.length === 0) { toast('Nothing to save', 'Add some tasks first'); return; }
+  const names = state.tasks.map(t => t.name);
+  const existing = state.templates.find(t => t.name.toLowerCase() === name.toLowerCase());
+  if (existing) existing.tasks = names;
+  else state.templates.push({ id: Date.now(), name: name, tasks: names });
+  els.templateName.value = '';
+  save(); render();
+  toast('TEMPLATE SAVED', name);
+}
+
+function loadTemplate(id) {
+  const tpl = state.templates.find(t => t.id === id);
+  if (!tpl) return;
+  state.tasks = tpl.tasks.map((n, i) => ({ id: Date.now() + i, name: n, done: false }));
+  save(); render();
+  toast('LOADED', tpl.name);
+}
+
+function deleteTemplate(id) {
+  state.templates = state.templates.filter(t => t.id !== id);
+  save(); render();
+}
+
+function redeem(id) {
+  const r = state.rewards.find(x => x.id === id);
+  if (!r || state.gems < r.cost) return;
+  state.gems -= r.cost;
+  state.owed.push({ id: Date.now(), name: r.name, when: new Date().toLocaleDateString() });
+  toast('REDEEMED!', r.name);
+  save(); render();
+}
+
+function addReward() {
+  const name = els.rewardName.value.trim();
+  const cost = parseInt(els.rewardCost.value, 10);
+  if (!name || !cost || cost < 1) return;
+  state.rewards.push({ id: Date.now(), name: name, cost: cost });
+  els.rewardName.value = ''; els.rewardCost.value = '';
+  save(); render();
+}
+
+function suggestReward() {
+  const name = els.suggestName.value.trim();
+  if (!name) return;
+  state.suggestions.push({ id: Date.now(), name: name, status: 'pending', reason: '' });
+  els.suggestName.value = '';
+  save(); render();
+  toast('IDEA SENT!', 'Your parent will take a look');
+}
+
+function editSuggestion(id, newName) {
+  const s = state.suggestions.find(x => x.id === id);
+  if (!s) return;
+  const v = newName.trim();
+  if (!v) return;
+  s.name = v;
+  // editing a declined idea puts it back in front of the parent
+  if (s.status === 'declined') { s.status = 'pending'; s.reason = ''; }
+  save(); render();
+  toast('IDEA UPDATED', 'Sent to your parent again');
+}
+
+function approveSuggestion(id, cost) {
+  const s = state.suggestions.find(x => x.id === id);
+  if (!s) return;
+  const c = parseInt(cost, 10);
+  if (!c || c < 1) { toast('Set a price', 'Enter gems first'); return; }
+  state.rewards.push({ id: Date.now(), name: s.name, cost: c });
+  s.status = 'approved';
+  s.reason = '';
+  s.cost = c;
+  save(); render();
+  toast('ADDED TO SHOP', s.name + ' — ' + c + ' 💎');
+}
+
+function declineSuggestion(id, reason) {
+  const s = state.suggestions.find(x => x.id === id);
+  if (!s) return;
+  s.status = 'declined';
+  s.reason = (reason || '').trim();
+  save(); render();
+}
+
+function clearSuggestion(id) {
+  state.suggestions = state.suggestions.filter(x => x.id !== id);
+  save(); render();
+}
+
+function deleteReward(id) {
+  state.rewards = state.rewards.filter(x => x.id !== id);
+  save(); render();
+}
+
+function markPaid(id) {
+  state.owed = state.owed.filter(x => x.id !== id);
+  save(); render();
+}
+
+function render() {
+  const need = xpForLevel(state.level);
+  els.levelLabel.textContent = 'Level ' + state.level;
+  els.xpLabel.textContent = state.xp + ' / ' + need + ' XP';
+  els.xpFill.style.width = Math.min(100, (state.xp / need) * 100) + '%';
+  els.streakNum.textContent = state.streak;
+  els.gemNum.textContent = state.gems;
+  els.doneNum.textContent = state.tasks.filter(t => t.done).length;
+
+  els.list.innerHTML = '';
+  if (state.tasks.length === 0) {
+    els.list.innerHTML = '<div class="empty">No blocks yet. Unlock Parent Mode to add a task.</div>';
+  }
+  state.tasks.forEach((t, idx) => {
+    const d = document.createElement('div');
+    d.className = 'task' + (t.done ? ' done' : '');
+    d.dataset.id = t.id;
+
+    // drag handle (parent only)
+    const handle = document.createElement('div');
+    handle.className = 'handle parent-only';
+    handle.textContent = '⠿';
+    handle.title = 'Drag to reorder';
+
+    const block = document.createElement('div');
+    block.className = 'block';
+    block.textContent = t.done ? '✓' : '';
+
+    const name = document.createElement('div');
+    name.className = 'name';
+    name.textContent = t.name;
+    // tap name in parent mode to rename inline
+    name.addEventListener('click', (e) => {
+      if (!parentMode) return;
+      e.stopPropagation();
+      const input = document.createElement('input');
+      input.className = 'name-edit';
+      input.value = t.name;
+      input.maxLength = 60;
+      name.replaceWith(input);
+      input.focus();
+      input.select();
+      const commit = () => renameTask(t.id, input.value);
+      input.addEventListener('blur', commit);
+      input.addEventListener('keydown', ev => {
+        if (ev.key === 'Enter') { ev.preventDefault(); input.blur(); }
+        if (ev.key === 'Escape') { input.value = t.name; input.blur(); }
+      });
+    });
+
+    const rew = document.createElement('div');
+    rew.className = 'rew';
+    rew.textContent = '+' + XP_PER_TASK + ' XP';
+
+    const del = document.createElement('button');
+    del.className = 'del parent-only';
+    del.textContent = '✕';
+    del.addEventListener('click', (e) => { e.stopPropagation(); deleteTask(t.id); });
+
+    // mining only when not in parent mode
+    d.addEventListener('click', () => { if (!parentMode) toggleTask(t.id, d); });
+
+    // --- drag to reorder (mouse + touch via HTML5 DnD on handle) ---
+    handle.draggable = true;
+    handle.addEventListener('dragstart', e => {
+      dragId = t.id; d.classList.add('dragging');
+      e.dataTransfer.effectAllowed = 'move';
+    });
+    handle.addEventListener('dragend', () => { d.classList.remove('dragging'); dragId = null; });
+    d.addEventListener('dragover', e => { e.preventDefault(); d.classList.add('drop-target'); });
+    d.addEventListener('dragleave', () => d.classList.remove('drop-target'));
+    d.addEventListener('drop', e => {
+      e.preventDefault(); d.classList.remove('drop-target');
+      if (dragId != null) reorderTask(dragId, t.id);
+    });
+
+    d.appendChild(handle);
+    d.appendChild(block);
+    d.appendChild(name);
+    d.appendChild(rew);
+    d.appendChild(del);
+    els.list.appendChild(d);
+  });
+
+  // Owed (things earned, waiting to be delivered)
+  els.owedList.innerHTML = '';
+  if (state.owed.length === 0) {
+    els.owedList.innerHTML = '<div class="owed-empty">Nothing owed right now. Redeemed rewards show up here.</div>';
+  }
+  state.owed.forEach(o => {
+    const el = document.createElement('div');
+    el.className = 'owed';
+    el.innerHTML = '<span class="txt">🎁 Owed: '+escapeHtml(o.name)+' <small style="color:#b8a860">('+o.when+')</small></span>';
+    const b = document.createElement('button');
+    b.className = 'paid parent-only'; b.textContent = 'Delivered';
+    b.addEventListener('click', () => markPaid(o.id));
+    el.appendChild(b);
+    els.owedList.appendChild(el);
+  });
+
+  // Rewards shop
+  els.rewardList.innerHTML = '';
+  if (state.rewards.length === 0) {
+    els.rewardList.innerHTML = '<div class="empty">No rewards yet. Add one below.</div>';
+  }
+  state.rewards.forEach(r => {
+    const el = document.createElement('div');
+    el.className = 'reward';
+    const affordable = state.gems >= r.cost;
+    el.innerHTML = '<div class="icon">💎</div>' +
+      '<div class="name">'+escapeHtml(r.name)+'</div>' +
+      '<div class="cost">'+r.cost+' 💎</div>';
+    const redeemBtn = document.createElement('button');
+    redeemBtn.className = 'small';
+    redeemBtn.textContent = 'Redeem';
+    redeemBtn.disabled = !affordable;
+    redeemBtn.addEventListener('click', () => redeem(r.id));
+    const delBtn = document.createElement('button');
+    delBtn.className = 'del parent-only';
+    delBtn.textContent = '✕';
+    delBtn.addEventListener('click', () => deleteReward(r.id));
+    el.appendChild(redeemBtn);
+    el.appendChild(delBtn);
+    els.rewardList.appendChild(el);
+  });
+
+  // Day templates
+  if (els.templateList) {
+    els.templateList.innerHTML = '';
+    if (state.templates.length === 0) {
+      els.templateList.innerHTML = '<div class="tmpl-empty">No templates yet. Save the current list to reuse it.</div>';
+    }
+    state.templates.forEach(tpl => {
+      const el = document.createElement('div');
+      el.className = 'tmpl';
+      const label = document.createElement('div');
+      label.className = 'tname';
+      label.textContent = tpl.name + ' (' + tpl.tasks.length + ')';
+      const loadBtn = document.createElement('button');
+      loadBtn.className = 'load'; loadBtn.textContent = 'Load';
+      loadBtn.addEventListener('click', () => loadTemplate(tpl.id));
+      const delBtn = document.createElement('button');
+      delBtn.className = 'del'; delBtn.textContent = '✕';
+      delBtn.addEventListener('click', () => deleteTemplate(tpl.id));
+      el.appendChild(label); el.appendChild(loadBtn); el.appendChild(delBtn);
+      els.templateList.appendChild(el);
+    });
+  }
+
+  // ---- Parent review: pending suggestions only ----
+  if (els.wishList) {
+    els.wishList.innerHTML = '';
+    const pending = state.suggestions.filter(s => s.status === 'pending');
+    if (pending.length === 0) {
+      els.wishList.innerHTML = '<div class="wish-empty">No new suggestions to review.</div>';
+    }
+    pending.forEach(sug => {
+      const el = document.createElement('div');
+      el.className = 'wish';
+      const txt = document.createElement('div');
+      txt.className = 'wtext';
+      txt.textContent = '“' + sug.name + '”';
+
+      const cost = document.createElement('input');
+      cost.className = 'wcost'; cost.type = 'number'; cost.min = '1'; cost.max = '999';
+      cost.placeholder = '💎';
+
+      const approve = document.createElement('button');
+      approve.className = 'approve'; approve.textContent = 'Approve';
+      approve.addEventListener('click', () => approveSuggestion(sug.id, cost.value));
+
+      const reason = document.createElement('input');
+      reason.className = 'wreason'; reason.type = 'text'; reason.maxLength = 80;
+      reason.placeholder = 'Reason (optional)…';
+
+      const decline = document.createElement('button');
+      decline.className = 'deny'; decline.textContent = 'Decline';
+      decline.addEventListener('click', () => declineSuggestion(sug.id, reason.value));
+
+      el.appendChild(txt);
+      el.appendChild(cost); el.appendChild(approve);
+      el.appendChild(reason); el.appendChild(decline);
+      els.wishList.appendChild(el);
+    });
+  }
+
+  // ---- Kid view: status of their ideas (visible to everyone) ----
+  if (els.myIdeas) {
+    els.myIdeas.innerHTML = '';
+    if (state.suggestions.length > 0) {
+      const head = document.createElement('div');
+      head.className = 'ideas-head';
+      head.textContent = 'My Ideas';
+      els.myIdeas.appendChild(head);
+    }
+    state.suggestions.forEach(sug => {
+      const el = document.createElement('div');
+      el.className = 'idea idea-' + sug.status;
+
+      const top = document.createElement('div');
+      top.className = 'idea-top';
+      const name = document.createElement('span');
+      name.className = 'idea-name';
+      name.textContent = '“' + sug.name + '”';
+      const badge = document.createElement('span');
+      badge.className = 'idea-badge b-' + sug.status;
+      badge.textContent = sug.status === 'approved' ? 'Approved ✓'
+        : sug.status === 'declined' ? 'Not this time'
+        : 'Waiting…';
+      top.appendChild(name); top.appendChild(badge);
+      el.appendChild(top);
+
+      if (sug.status === 'approved') {
+        const info = document.createElement('div');
+        info.className = 'idea-info';
+        info.textContent = 'Added to shop for ' + sug.cost + ' 💎';
+        el.appendChild(info);
+      }
+      if (sug.status === 'declined' && sug.reason) {
+        const info = document.createElement('div');
+        info.className = 'idea-info';
+        info.textContent = 'Reason: ' + sug.reason;
+        el.appendChild(info);
+      }
+
+      // Pending or declined ideas can be edited by the child
+      if (sug.status === 'pending' || sug.status === 'declined') {
+        const editBtn = document.createElement('button');
+        editBtn.className = 'idea-edit';
+        editBtn.textContent = sug.status === 'declined' ? 'Change & resend' : 'Edit';
+        editBtn.addEventListener('click', () => {
+          const input = document.createElement('input');
+          input.className = 'idea-editfield';
+          input.value = sug.name; input.maxLength = 50;
+          el.appendChild(input); input.focus(); input.select();
+          const commit = () => editSuggestion(sug.id, input.value);
+          input.addEventListener('blur', commit);
+          input.addEventListener('keydown', ev => {
+            if (ev.key === 'Enter') { ev.preventDefault(); input.blur(); }
+            if (ev.key === 'Escape') { input.value = sug.name; input.blur(); }
+          });
+        });
+        el.appendChild(editBtn);
+      }
+
+      // Once decided, let the child clear it away
+      if (sug.status !== 'pending') {
+        const okBtn = document.createElement('button');
+        okBtn.className = 'idea-clear';
+        okBtn.textContent = 'Got it';
+        okBtn.addEventListener('click', () => clearSuggestion(sug.id));
+        el.appendChild(okBtn);
+      }
+
+      els.myIdeas.appendChild(el);
+    });
+  }
+}
+
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+els.add.addEventListener('click', addTask);
+els.field.addEventListener('keydown', e => { if (e.key === 'Enter') addTask(); });
+els.reset.addEventListener('click', newDay);
+els.saveTemplate.addEventListener('click', saveTemplate);
+els.templateName.addEventListener('keydown', e => { if (e.key === 'Enter') saveTemplate(); });
+els.addReward.addEventListener('click', addReward);
+els.suggestBtn.addEventListener('click', suggestReward);
+els.suggestName.addEventListener('keydown', e => { if (e.key === 'Enter') suggestReward(); });
+els.rewardCost.addEventListener('keydown', e => { if (e.key === 'Enter') addReward(); });
+
+// ---- Parent mode / PIN ----
+let pinMode = 'unlock'; // 'unlock' | 'set' | 'confirm'
+let pendingPin = null;
+
+function setParentMode(on) {
+  parentMode = on;
+  state.unlocked = on;
+  save();
+  document.body.classList.toggle('parent', on);
+  els.parentToggle.classList.toggle('on', on);
+  els.parentToggle.textContent = on ? '🔓 Parent Mode (on)' : '🔒 Parent Mode';
+  render();
+}
+
+function openPin(mode) {
+  pinMode = mode;
+  els.pinInput.value = '';
+  els.pinErr.textContent = '';
+  if (mode === 'set') {
+    els.pinTitle.textContent = 'Set Parent PIN';
+    els.pinPrompt.textContent = 'Choose a 4-digit PIN';
+  } else if (mode === 'confirm') {
+    els.pinTitle.textContent = 'Confirm PIN';
+    els.pinPrompt.textContent = 'Enter it again';
+  } else {
+    els.pinTitle.textContent = 'Parent PIN';
+    els.pinPrompt.textContent = 'Enter your 4-digit PIN';
+  }
+  els.pinModal.classList.add('show');
+  setTimeout(() => els.pinInput.focus(), 50);
+}
+
+function closePin() { els.pinModal.classList.remove('show'); }
+
+function submitPin() {
+  const v = els.pinInput.value.trim();
+  if (!/^\d{4}$/.test(v)) { els.pinErr.textContent = 'Use 4 digits'; return; }
+  if (pinMode === 'set') {
+    pendingPin = v; openPin('confirm'); return;
+  }
+  if (pinMode === 'confirm') {
+    if (v !== pendingPin) { pendingPin = null; els.pinErr.textContent = "PINs didn't match — start over"; openPin('set'); return; }
+    state.pin = v; pendingPin = null; save(); closePin(); setParentMode(true); return;
+  }
+  // unlock
+  if (v === state.pin) { closePin(); setParentMode(true); }
+  else els.pinErr.textContent = 'Wrong PIN';
+}
+
+els.parentToggle.addEventListener('click', () => {
+  if (parentMode) { setParentMode(false); return; }      // toggle off freely
+  if (!state.pin) openPin('set');                         // first time: create one
+  else openPin('unlock');
+});
+els.pinOk.addEventListener('click', submitPin);
+els.pinCancel.addEventListener('click', closePin);
+els.pinInput.addEventListener('keydown', e => { if (e.key === 'Enter') submitPin(); });
+
+// --- Touch/pointer drag fallback (HTML5 DnD is flaky on touch) ---
+let ptrDrag = null;
+els.list.addEventListener('pointerdown', e => {
+  const handle = e.target.closest('.handle');
+  if (!handle || !parentMode) return;
+  const taskEl = handle.closest('.task');
+  if (!taskEl) return;
+  e.preventDefault();
+  ptrDrag = { id: Number(taskEl.dataset.id), el: taskEl };
+  taskEl.classList.add('dragging');
+  taskEl.setPointerCapture?.(e.pointerId);
+});
+els.list.addEventListener('pointermove', e => {
+  if (!ptrDrag) return;
+  const under = document.elementFromPoint(e.clientX, e.clientY);
+  const overTask = under && under.closest('.task');
+  els.list.querySelectorAll('.task').forEach(t => t.classList.remove('drop-target'));
+  if (overTask && Number(overTask.dataset.id) !== ptrDrag.id) overTask.classList.add('drop-target');
+});
+els.list.addEventListener('pointerup', e => {
+  if (!ptrDrag) return;
+  const under = document.elementFromPoint(e.clientX, e.clientY);
+  const overTask = under && under.closest('.task');
+  ptrDrag.el.classList.remove('dragging');
+  els.list.querySelectorAll('.task').forEach(t => t.classList.remove('drop-target'));
+  if (overTask) {
+    const toId = Number(overTask.dataset.id);
+    if (toId !== ptrDrag.id) reorderTask(ptrDrag.id, toId);
+  }
+  ptrDrag = null;
+});
+els.list.addEventListener('pointercancel', () => {
+  if (ptrDrag) { ptrDrag.el.classList.remove('dragging'); ptrDrag = null; }
+  els.list.querySelectorAll('.task').forEach(t => t.classList.remove('drop-target'));
+});
+
+load();
+</script>
+</body>
+</html>
